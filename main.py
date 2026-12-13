@@ -1,6 +1,14 @@
+"""One-line entry: the funniest excuse for being late.
+
+Writes the excuse to /output/entry.txt for the make.fun harness.
+"""
+
 import os
 
-LINE = "Sorry I'm late — my alarm clock filed for unemployment, so I had to negotiate with the snooze button as its legal representative."
+LINE = (
+    "Sorry I'm late — my alarm clock filed for unemployment, "
+    "so I had to negotiate with the snooze button as its legal representative."
+)
 
 def main():
     os.makedirs("/output", exist_ok=True)
